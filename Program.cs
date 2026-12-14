@@ -12,9 +12,7 @@ class Program
         return sum;
     }
 
-    static void Main()
-    {
-        Console.OutputEncoding = System.Text.Encoding.UTF8;
+    static void Main(
 
         Check(3, 6);
         Check(5, 15);
