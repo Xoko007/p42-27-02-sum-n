@@ -1,8 +1,7 @@
-using System;
 
 class Program
 {
-    // Верните сумму 1 + 2 + ... + n
+ 
     static int Sum(int n)
     {
         int sum = 0;
